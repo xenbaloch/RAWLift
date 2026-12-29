@@ -1,6 +1,6 @@
 # RAWLift
 
-A 14-Bit RAW Benchmark and Adaptive Tone Curves for Backlit Low-Light Restoration
+RAWLift: Rethinking Backlit Low-Light Restoration with Selective Exposure and Adaptive Tone Curves
 
 ## BALit dataset
 
