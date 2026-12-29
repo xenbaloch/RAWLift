@@ -9,7 +9,7 @@ BALit contains 1,000 image pairs for backlit low-light restoration. Each pair in
 - **RAW inputs** — 1,000 original Canon `.CR2` files (21.5 GB).
 - **Reference images** — 1,000 expert-retouched images (26.84 GB).
 
-[Download BALit from IEEE DataPort](https://doi.org/10.21227/cdqg-q549). Sign in to IEEE DataPort to access the dataset files.
+[Download BALit from IEEE DataPort](https://doi.org/10.21227/cdqg-q549). 
 
 ## Code
 
